@@ -2,7 +2,7 @@
   <img src="RRDeskLOGO.png" alt="RR Desk Logo" width="120" />
 </p>
 
-<h1 align="center">RR Desk — Rust Remote Desk <code>v1.0.1</code></h1>
+<h1 align="center">RR Desk — Rust Remote Desk <code>v1.0.2</code></h1>
 
 <p align="center">
   <b>Fast. Lightweight. Encrypted. Zero Setup.</b><br/>
@@ -11,18 +11,26 @@
 
 ---
 
-## Downloads (`v1.0.1`)
+## Downloads (`v1.0.2`)
 
 | Platform | File | Notes |
 | --- | --- | --- |
 | **Windows (x64)** | [`RR-Desk.exe`](./RR-Desk.exe) | Standalone executable |
 | **Linux (x64)** | [`RR-Desk`](./RR-Desk) | Standalone binary |
 
-### What's New in `v1.0.1`
+### What's New in `v1.0.2`
+- **Smoother High-Ping Streaming:** Adaptive RTT-aware keyframe cooldown (`800–2500 ms`) prevents keyframe storms over relay/mobile hotspot links.
+- **Lower Bandwidth Usage:** Eliminated duplicate recovery requests during temporary packet-loss spikes.
+- **Versioned Release Archives:** Automated builds now output versioned files (`RR-Desk-Windows-v1.0.2.zip` and `RR-Desk-Linux-v1.0.2.zip`).
+
+<details>
+<summary>Previous Changes (<code>v1.0.1</code>)</summary>
+
 - Fixed **Recent Sessions** remove (`×`) button click handling.
-- Improved high-ping internet connection stability with automatic handshake retries.
-- Added throttled capture diagnostics in Logs for faster Linux/Windows troubleshooting.
+- Improved high-ping connection stability with automatic handshake retries.
+- Added throttled capture diagnostics in **Settings → Logs**.
 - Improved empty Remote View status message while waiting for the first frame.
+</details>
 
 ---
 
@@ -40,7 +48,7 @@
    chmod +x RR-Desk
    ./RR-Desk
    ```
-   *(For screen capture & input on Linux, make sure `gnome-screenshot` / `grim`, `ffmpeg`, `imagemagick`, and `xdotool` / `ydotool` are installed if needed.)*
+   *(For best performance on Ubuntu GNOME, select **Ubuntu on Xorg** at login.)*
 
 ---
 
