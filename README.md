@@ -15,8 +15,8 @@
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| **Windows (x64)** | [`RR-Desk.exe`](./RR-Desk.exe) | Standalone executable (no install needed) |
-| **Linux (x64)** | [`RR-Desk`](./RR-Desk) | Standalone binary (no install needed) |
+| **Windows (x64)** | [`RR-Desk.exe`](https://github.com/HanuGupta-06/RR-Desk-Public/releases) | Standalone executable (no install needed) |
+| **Linux (x64)** | [`RR-Desk`]([./RR-Desk](https://github.com/HanuGupta-06/RR-Desk-Public/releases)) | Standalone binary (no install needed) |
 
 ---
 
